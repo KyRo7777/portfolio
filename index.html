@@ -1,82 +1,96 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dhrubajyoti Das | Data Analyst Portfolio</title>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dhrubajyoti Das | Data Analyst</title>
+<meta name="description" content="Portfolio of Dhrubajyoti Das: data analysis projects in SQL, Python, Power BI and Excel, plus machine learning.">
 <style>
-:root{--bg:#f0fcff;--card:#ffffff;--line:#c9eef5;--text:#06283d;--muted:#4d7184;--a:#06b6d4;--b:#2563eb}
+:root{--bg:#0a0e13;--panel:#111821;--panel2:#161f2b;--line:#222d3b;--tx:#e8eef5;--mute:#93a1b3;--cy:#22d3ee;--bl:#3b82f6;--ok:#34d399;--warn:#f59e0b}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:Poppins,system-ui,sans-serif;background:radial-gradient(ellipse at top left,#d4f6ff 0,transparent 55%),radial-gradient(ellipse at bottom right,#dbeafe 0,transparent 55%),var(--bg) fixed;color:var(--text);line-height:1.6}
-#stars{position:fixed;inset:0;z-index:-1}
-nav{position:fixed;top:0;left:0;right:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:14px 6vw;background:rgba(240,252,255,.8);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-.logo{font-weight:700;font-size:1.3rem}
-nav ul{display:flex;gap:28px;list-style:none}
-nav a{color:var(--muted);text-decoration:none;font-weight:500;font-size:.95rem;padding-bottom:4px;border-bottom:2px solid transparent;transition:.2s}
-nav a:hover,nav a.on{color:var(--text);border-color:var(--a)}
-section{padding:110px 6vw 40px;max-width:1200px;margin:auto}
-h2{font-size:2rem;margin-bottom:8px}
-.sub{color:var(--muted);margin-bottom:32px}
-.grad{background:linear-gradient(90deg,var(--a),#3b82f6);-webkit-background-clip:text;color:transparent}
-#hero{min-height:100vh;display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
-.role{font-size:1.6rem;font-weight:500;min-height:2.4rem}
-.role::after{content:"|";animation:blink 1s infinite}
-@keyframes blink{50%{opacity:0}}
-#hero h1{font-size:clamp(2.2rem,5vw,3.6rem);line-height:1.15;margin:8px 0 18px}
-#hero p{color:var(--muted);max-width:480px}
-.btns{display:flex;gap:14px;margin:28px 0 22px;flex-wrap:wrap}
-.btn{padding:12px 26px;border-radius:999px;font-weight:600;text-decoration:none;color:var(--text);border:1px solid var(--line);cursor:pointer;background:transparent;font-family:inherit;font-size:.95rem}
-.btn.p{color:#fff;background:linear-gradient(90deg,var(--a),var(--b));border:0;box-shadow:0 8px 24px rgba(6,182,212,.35)}
-.social{display:flex;gap:16px}.social a{color:var(--text);text-decoration:none;font-weight:600;border-bottom:1px solid var(--a)}
-.photo{aspect-ratio:64/56;border-radius:20px;border:1px solid var(--line);background:linear-gradient(135deg,#a5f3fc,#93c5fd);box-shadow:0 20px 50px rgba(37,99,235,.2);padding:10px;display:grid;place-items:center;color:var(--muted);text-align:center;padding:20px;overflow:hidden}
-.photo svg{width:100%;height:100%;border-radius:12px}.photo img{width:100%;height:100%;object-fit:cover;image-rendering:pixelated;border-radius:12px}
-.grid2{display:grid;grid-template-columns:1fr 1fr;gap:24px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;transition:.25s}
-.card{box-shadow:0 6px 24px rgba(6,182,212,.08)}.card:hover{transform:translateY(-4px);border-color:var(--a)}
-pre{background:#06283d;border-radius:12px;padding:16px;font-size:.85rem;overflow:auto;color:#a5f3fc;margin-top:12px}
-.card h3{margin-bottom:8px}.card p{color:var(--muted);font-size:.95rem}
-.marquee{overflow:hidden;border:1px solid var(--line);border-radius:18px;padding:22px 0;background:var(--card)}
-.track{display:flex;gap:18px;width:max-content;animation:scroll 28s linear infinite}
-.track span{padding:10px 22px;border:1px solid var(--line);border-radius:999px;color:var(--muted);white-space:nowrap}
-@keyframes scroll{to{transform:translateX(-50%)}}
-.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:24px}
-.filters button{padding:7px 18px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--muted);cursor:pointer;font-family:inherit}
-.filters button.on{background:var(--a);color:#fff;border-color:var(--a)}
-.projects{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:22px}
-.tag{display:inline-block;font-size:.75rem;padding:2px 10px;border-radius:999px;background:#e0f7fb;color:#0e7490;margin:10px 6px 0 0}
-.links{margin-top:14px;display:flex;gap:16px}.links a{color:var(--a);text-decoration:none;font-weight:600;font-size:.9rem}
-.tl{border-left:2px solid var(--line);padding-left:26px;display:grid;gap:26px}
-.tl .item{position:relative}.tl .item::before{content:"";position:absolute;left:-34px;top:8px;width:14px;height:14px;border-radius:50%;background:var(--a);box-shadow:0 0 14px var(--a)}
-.date{color:var(--a);font-size:.85rem;font-weight:600}
-form{display:grid;gap:14px;max-width:640px}
-input,textarea{width:100%;padding:13px 16px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--text);font-family:inherit;font-size:.95rem}
-input:focus,textarea:focus{outline:none;border-color:var(--a)}
-footer{text-align:center;color:var(--muted);padding:60px 6vw 40px;font-size:.9rem}
-.reveal{opacity:0;transform:translateY(24px);transition:.7s}.reveal.in{opacity:1;transform:none}
-@media(max-width:800px){#hero,.grid2{grid-template-columns:1fr}nav ul{display:none}}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:var(--bg);color:var(--tx);font:16px/1.6 "Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:0;z-index:10;background:rgba(10,14,19,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:16px}
+.logo{font-weight:700;letter-spacing:-.2px;white-space:nowrap;flex-shrink:0}
+nav{display:flex;gap:22px;overflow-x:auto;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav a{color:var(--mute);font-size:14.5px;white-space:nowrap}
+nav a:hover,nav a.on{color:var(--tx)}
+section{padding:72px 0}
+.eyebrow{color:var(--cy);font-size:12.5px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;margin-bottom:14px}
+h1{font-size:clamp(36px,5.6vw,60px);line-height:1.08;letter-spacing:-1.5px;font-weight:800}
+h1 em{font-style:normal;color:var(--cy);display:block}
+h2{font-size:clamp(26px,3.4vw,34px);letter-spacing:-.6px;line-height:1.2;margin-bottom:10px}
+.lead{color:var(--mute);max-width:640px;margin-top:22px;font-size:17px}
+.sub{color:var(--mute);max-width:680px;margin-bottom:30px}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;padding:64px 0 40px}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.btn{padding:11px 20px;border-radius:10px;font-weight:600;font-size:15px;border:1px solid transparent}
+.btn.p{background:var(--cy);color:#04222a}.btn.p:hover{background:#67e8f9}
+.btn.s{background:#fff;color:#0a0e13}.btn.s:hover{background:#dbe4ee}
+.btn.g{border-color:var(--line);color:var(--tx)}.btn.g:hover{border-color:var(--mute)}
+.frame{aspect-ratio:64/56;border-radius:20px;overflow:hidden;border:1px solid var(--line);background:#0f1a26;box-shadow:0 24px 60px rgba(34,211,238,.08)}
+.frame svg{display:block;width:100%;height:100%}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:8px}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px 22px}
+.stat b{display:block;font-size:34px;letter-spacing:-1px;color:var(--cy);line-height:1.1}
+.stat span{color:var(--mute);font-size:14px}
+.grid{display:grid;gap:16px}
+.g2{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column}
+.card h3{font-size:17px;letter-spacing:-.2px;margin-bottom:6px}
+.card p{color:var(--mute);font-size:14.5px;flex:1}
+.meta{margin-top:14px;font-size:12.5px;color:var(--cy)}
+.card .go{margin-top:12px;font-size:13.5px;font-weight:600;color:var(--tx)}
+.card .go:hover{color:var(--cy)}
+.card:hover{border-color:#33475f}
+.check .row{display:flex;gap:26px;margin:12px 0 14px}
+.check small{display:block;color:var(--mute);font-size:12px;text-transform:uppercase;letter-spacing:.8px}
+.check .n{font-size:30px;font-weight:800;letter-spacing:-1px;line-height:1.15}
+.check .a .n{color:var(--warn)}.check .b .n{color:var(--ok)}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}
+.filters button{background:transparent;color:var(--mute);border:1px solid var(--line);padding:7px 15px;border-radius:999px;font:inherit;font-size:14px;cursor:pointer}
+.filters button:hover{color:var(--tx);border-color:var(--mute)}
+.filters button.on{background:var(--cy);border-color:var(--cy);color:#04222a;font-weight:600}
+.skill{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px 22px}
+.skill h3{font-size:15px;margin-bottom:6px}.skill p{color:var(--mute);font-size:14.5px}
+.date{font-size:12.5px;color:var(--mute);margin-bottom:6px}
+.edu{display:grid;gap:0;background:var(--panel);border:1px solid var(--line);border-radius:14px}
+.edu div{display:flex;justify-content:space-between;gap:16px;padding:16px 22px;border-bottom:1px solid var(--line)}
+.edu div:last-child{border:0}.edu span{color:var(--mute);font-size:14.5px;text-align:right}
+.contact{display:flex;gap:12px;flex-wrap:wrap}
+footer{border-top:1px solid var(--line);padding:26px 0;color:var(--mute);font-size:14px}
+.reveal{opacity:0;transform:translateY(14px);transition:.5s}.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+@media(max-width:900px){.hero{grid-template-columns:1fr;gap:32px}.g3,.g4{grid-template-columns:repeat(2,1fr)}.frame{max-width:520px}}
+@media(max-width:600px){.wrap{padding:0 18px}section{padding:52px 0}.g2,.g3,.g4{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr 1fr}.stat{padding:14px}.stat b{font-size:24px}.edu div{flex-direction:column;gap:2px}.edu span{text-align:left}}
 </style>
 </head>
 <body>
-<canvas id="stars"></canvas>
-<nav>
-  <div class="logo">Dhrubajyoti<span class="grad">.dev</span></div>
-  <ul>
-    <li><a href="#hero" class="on">Home</a></li><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li>
-    <li><a href="#projects">Projects</a></li><li><a href="#certs">Certificates</a></li><li><a href="#contact">Contact</a></li>
-  </ul>
-</nav>
+<header><div class="wrap">
+  <a class="logo" href="#top">Dhrubajyoti Das</a>
+  <nav>
+    <a href="#projects">Projects</a><a href="#findings">Findings</a><a href="#skills">Skills</a><a href="#certificates">Certificates</a><a href="#education">Education</a><a href="#contact">Contact</a>
+  </nav>
+</div></header>
 
-<section id="hero">
-  <div>
-    <div class="role" id="role"></div>
-    <h1><span class="grad">Hello I'm</span><br>Dhrubajyoti Das</h1>
-    <p>I turn raw data into clear answers: SQL, Python, Power BI and machine learning projects built to be understood.</p>
-    <div class="btns"><a class="btn p" href="#projects">View My Work</a><a class="btn" href="#" id="resume">View Resume</a></div>
-    <div class="social"><a href="https://www.linkedin.com/in/dhrubajyoti-das-806ab742a">LinkedIn</a><a href="https://github.com/KyRo7777">GitHub</a><a id="kaggle" href="#" hidden>Kaggle</a></div>
-  </div>
-  <div class="photo"><svg id="avatar" viewBox="0 0 64 56" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges" role="img" aria-label="Pixel art of a developer in a blue hoodie, facing the viewer, typing on a laptop and sipping coffee">
+<main id="top">
+<div class="wrap">
+  <div class="hero">
+    <div>
+      <div class="eyebrow">Data analytics portfolio</div>
+      <h1>Eighteen projects, each one ending in <em>a number you can check</em></h1>
+      <p class="lead">I'm Dhrubajyoti Das, a computer science student in Kolkata. I clean data, ask a clear question of it and report what it shows, using SQL, Python, Power BI and Excel. I also build machine learning models and say plainly where they fall short.</p>
+      <div class="btns">
+        <a class="btn p" href="#projects">See the projects</a>
+        <a class="btn s" href="Dhrubajyoti-Das-Resume.pdf">Resume</a>
+        <a class="btn g" href="https://github.com/KyRo7777">Browse the code</a>
+      </div>
+    </div>
+    <div class="frame"><svg id="avatar" viewBox="0 0 64 56" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges" role="img" aria-label="Pixel art of a developer in a blue hoodie, facing the viewer, typing on a laptop and sipping coffee">
 <style>
 #avatar .h{animation:ty .34s steps(1) infinite}
 @keyframes ty{0%{transform:translate(0,0)}50%{transform:translate(1px,-1px)}}
@@ -97,120 +111,134 @@ footer{text-align:center;color:var(--muted);padding:60px 6vw 40px;font-size:.9re
 <g><rect x="0" y="45" width="64" height="2" fill="#dfae7e"/><rect x="0" y="47" width="64" height="1" fill="#a9774a"/><rect x="0" y="48" width="64" height="1" fill="#c28c5c"/><rect x="0" y="49" width="30" height="1" fill="#c28c5c"/><rect x="30" y="49" width="6" height="1" fill="#b57f50"/><rect x="36" y="49" width="28" height="1" fill="#c28c5c"/><rect x="0" y="50" width="4" height="1" fill="#c28c5c"/><rect x="4" y="50" width="10" height="1" fill="#b57f50"/><rect x="14" y="50" width="30" height="1" fill="#c28c5c"/><rect x="44" y="50" width="12" height="1" fill="#b57f50"/><rect x="56" y="50" width="8" height="1" fill="#c28c5c"/><rect x="0" y="51" width="64" height="1" fill="#c28c5c"/><rect x="0" y="52" width="22" height="1" fill="#c28c5c"/><rect x="22" y="52" width="14" height="1" fill="#b57f50"/><rect x="36" y="52" width="28" height="1" fill="#c28c5c"/><rect x="0" y="53" width="64" height="1" fill="#c28c5c"/><rect x="0" y="54" width="52" height="1" fill="#c28c5c"/><rect x="52" y="54" width="8" height="1" fill="#b57f50"/><rect x="60" y="54" width="4" height="1" fill="#c28c5c"/><rect x="0" y="55" width="64" height="1" fill="#c28c5c"/></g><g><rect x="9" y="32" width="1" height="1" fill="#6fc98e"/><rect x="6" y="36" width="1" height="1" fill="#6fc98e"/><rect x="12" y="36" width="1" height="1" fill="#6fc98e"/><rect x="5" y="37" width="1" height="1" fill="#5ab87c"/><rect x="6" y="37" width="2" height="1" fill="#6fc98e"/><rect x="8" y="33" width="1" height="5" fill="#5ab87c"/><rect x="9" y="33" width="2" height="5" fill="#6fc98e"/><rect x="11" y="37" width="1" height="1" fill="#5ab87c"/><rect x="12" y="37" width="2" height="1" fill="#6fc98e"/><rect x="4" y="38" width="2" height="1" fill="#5ab87c"/><rect x="6" y="38" width="4" height="1" fill="#6fc98e"/><rect x="10" y="38" width="2" height="1" fill="#5ab87c"/><rect x="12" y="38" width="3" height="1" fill="#6fc98e"/><rect x="5" y="39" width="1" height="1" fill="#5ab87c"/><rect x="6" y="39" width="2" height="1" fill="#6fc98e"/><rect x="8" y="39" width="1" height="1" fill="#5ab87c"/><rect x="9" y="39" width="2" height="1" fill="#6fc98e"/><rect x="11" y="39" width="1" height="1" fill="#5ab87c"/><rect x="12" y="39" width="2" height="1" fill="#6fc98e"/><rect x="6" y="40" width="1" height="1" fill="#6fc98e"/><rect x="9" y="40" width="1" height="1" fill="#6fc98e"/><rect x="12" y="40" width="1" height="1" fill="#6fc98e"/><rect x="6" y="41" width="7" height="1" fill="#c9774f"/><rect x="6" y="42" width="7" height="4" fill="#e0906c"/></g><g><rect x="21" y="33" width="22" height="1" fill="#f2f6fb"/><rect x="22" y="34" width="21" height="2" fill="#d7dfea"/><rect x="22" y="36" width="10" height="1" fill="#d7dfea"/><rect x="32" y="36" width="2" height="1" fill="#ffffff"/><rect x="34" y="36" width="9" height="1" fill="#d7dfea"/><rect x="22" y="37" width="9" height="1" fill="#d7dfea"/><rect x="31" y="37" width="4" height="1" fill="#ffffff"/><rect x="35" y="37" width="8" height="1" fill="#d7dfea"/><rect x="22" y="38" width="8" height="2" fill="#d7dfea"/><rect x="30" y="38" width="2" height="2" fill="#ffffff"/><rect x="32" y="38" width="2" height="2" fill="#bfe9f5"/><rect x="34" y="38" width="2" height="2" fill="#ffffff"/><rect x="36" y="38" width="7" height="2" fill="#d7dfea"/><rect x="22" y="40" width="9" height="1" fill="#d7dfea"/><rect x="31" y="40" width="4" height="1" fill="#ffffff"/><rect x="35" y="40" width="8" height="1" fill="#d7dfea"/><rect x="22" y="41" width="10" height="1" fill="#d7dfea"/><rect x="32" y="41" width="2" height="1" fill="#ffffff"/><rect x="34" y="41" width="9" height="1" fill="#d7dfea"/><rect x="21" y="34" width="1" height="9" fill="#c4cfdd"/><rect x="22" y="42" width="21" height="1" fill="#d7dfea"/><rect x="43" y="33" width="1" height="10" fill="#aab7c8"/><rect x="21" y="43" width="23" height="1" fill="#aab7c8"/><rect x="19" y="44" width="27" height="1" fill="#c2ccda"/><rect x="19" y="45" width="27" height="1" fill="#a9b5c6"/><rect x="19" y="46" width="27" height="1" fill="#7d8aa0"/></g>
 <g class="bob"><g><rect x="17" y="33" width="2" height="1" fill="#5b9bea"/><rect x="16" y="34" width="4" height="1" fill="#5b9bea"/><rect x="16" y="35" width="2" height="2" fill="#4682d4"/><rect x="18" y="35" width="3" height="2" fill="#5b9bea"/><rect x="19" y="37" width="2" height="1" fill="#5b9bea"/><rect x="16" y="37" width="3" height="2" fill="#4682d4"/><rect x="17" y="39" width="2" height="2" fill="#4682d4"/><rect x="19" y="38" width="3" height="3" fill="#5b9bea"/><rect x="17" y="41" width="3" height="1" fill="#4682d4"/><rect x="20" y="41" width="3" height="1" fill="#5b9bea"/><rect x="18" y="42" width="1" height="1" fill="#4682d4"/><rect x="19" y="42" width="4" height="1" fill="#5b9bea"/><rect x="18" y="43" width="1" height="1" fill="#5b9bea"/><rect x="19" y="43" width="6" height="3" fill="#4682d4"/></g><g class="h"><rect x="22" y="43" width="1" height="1" fill="#dba878"/><rect x="23" y="43" width="2" height="1" fill="#c78f62"/><rect x="22" y="44" width="4" height="1" fill="#c78f62"/><rect x="22" y="45" width="3" height="1" fill="#c78f62"/><rect x="25" y="45" width="1" height="1" fill="#b07750"/><rect x="23" y="46" width="2" height="1" fill="#c78f62"/></g></g>
 <g class="p1"><rect x="46" y="33" width="3" height="1" fill="#5b9bea"/><rect x="45" y="34" width="5" height="1" fill="#5b9bea"/><rect x="45" y="35" width="3" height="1" fill="#5b9bea"/><rect x="48" y="35" width="1" height="1" fill="#7bb2f2"/><rect x="49" y="35" width="2" height="1" fill="#5b9bea"/><rect x="45" y="36" width="2" height="1" fill="#5b9bea"/><rect x="47" y="36" width="3" height="1" fill="#7bb2f2"/><rect x="50" y="36" width="2" height="1" fill="#5b9bea"/><rect x="46" y="37" width="2" height="1" fill="#5b9bea"/><rect x="48" y="37" width="3" height="1" fill="#7bb2f2"/><rect x="51" y="37" width="2" height="1" fill="#5b9bea"/><rect x="47" y="38" width="2" height="1" fill="#5b9bea"/><rect x="49" y="38" width="4" height="1" fill="#7bb2f2"/><rect x="53" y="38" width="1" height="1" fill="#5b9bea"/><rect x="48" y="39" width="3" height="1" fill="#5b9bea"/><rect x="51" y="39" width="3" height="1" fill="#7bb2f2"/><rect x="54" y="39" width="2" height="1" fill="#5b9bea"/><rect x="49" y="40" width="3" height="1" fill="#5b9bea"/><rect x="52" y="40" width="3" height="1" fill="#7bb2f2"/><rect x="55" y="40" width="2" height="1" fill="#5b9bea"/><rect x="51" y="41" width="2" height="1" fill="#5b9bea"/><rect x="53" y="41" width="3" height="1" fill="#7bb2f2"/><rect x="56" y="41" width="2" height="1" fill="#5b9bea"/><rect x="52" y="42" width="2" height="1" fill="#5b9bea"/><rect x="54" y="42" width="3" height="1" fill="#7bb2f2"/><rect x="57" y="42" width="2" height="1" fill="#5b9bea"/><rect x="53" y="43" width="1" height="1" fill="#5b9bea"/><rect x="54" y="43" width="4" height="1" fill="#4682d4"/><rect x="53" y="44" width="5" height="1" fill="#4682d4"/><rect x="54" y="45" width="4" height="1" fill="#4682d4"/><rect x="58" y="43" width="1" height="3" fill="#5b9bea"/><rect x="50" y="39" width="6" height="1" fill="#6b3d1f"/><rect x="50" y="40" width="5" height="1" fill="#fbfdff"/><rect x="51" y="41" width="4" height="1" fill="#7fd3e6"/><rect x="56" y="41" width="2" height="1" fill="#fbfdff"/><rect x="50" y="41" width="1" height="2" fill="#fbfdff"/><rect x="51" y="42" width="1" height="1" fill="#7fd3e6"/><rect x="52" y="42" width="2" height="1" fill="#fff"/><rect x="54" y="42" width="1" height="1" fill="#7fd3e6"/><rect x="56" y="42" width="1" height="1" fill="#c78f62"/><rect x="57" y="42" width="1" height="1" fill="#dba878"/><rect x="58" y="42" width="2" height="1" fill="#c78f62"/><rect x="50" y="43" width="5" height="2" fill="#fbfdff"/><rect x="55" y="40" width="1" height="5" fill="#dfe8f1"/><rect x="56" y="43" width="4" height="2" fill="#c78f62"/><rect x="50" y="45" width="6" height="1" fill="#dfe8f1"/><rect x="56" y="45" width="3" height="1" fill="#c78f62"/><rect x="59" y="45" width="1" height="1" fill="#b07750"/><g class="st"><rect x="53" y="35" width="1" height="2" fill="#ffffff"/><rect x="51" y="36" width="1" height="2" fill="#ffffff"/><rect x="55" y="36" width="1" height="2" fill="#ffffff"/></g></g><g class="p2"><rect x="46" y="33" width="2" height="1" fill="#5b9bea"/><rect x="48" y="33" width="1" height="1" fill="#7bb2f2"/><rect x="49" y="33" width="2" height="1" fill="#5b9bea"/><rect x="45" y="34" width="1" height="1" fill="#5b9bea"/><rect x="46" y="34" width="4" height="1" fill="#4682d4"/><rect x="45" y="35" width="5" height="1" fill="#4682d4"/><rect x="45" y="36" width="1" height="1" fill="#5b9bea"/><rect x="46" y="36" width="4" height="1" fill="#4682d4"/><rect x="50" y="34" width="1" height="3" fill="#5b9bea"/><rect x="46" y="37" width="2" height="1" fill="#5b9bea"/><rect x="48" y="37" width="1" height="1" fill="#7bb2f2"/><rect x="42" y="30" width="6" height="1" fill="#6b3d1f"/><rect x="42" y="31" width="5" height="1" fill="#fbfdff"/><rect x="43" y="32" width="4" height="1" fill="#7fd3e6"/><rect x="48" y="32" width="2" height="1" fill="#fbfdff"/><rect x="42" y="32" width="1" height="2" fill="#fbfdff"/><rect x="43" y="33" width="1" height="1" fill="#7fd3e6"/><rect x="44" y="33" width="2" height="1" fill="#fff"/><rect x="46" y="33" width="1" height="1" fill="#7fd3e6"/><rect x="48" y="33" width="1" height="1" fill="#c78f62"/><rect x="49" y="33" width="1" height="1" fill="#dba878"/><rect x="50" y="33" width="2" height="1" fill="#c78f62"/><rect x="42" y="34" width="5" height="2" fill="#fbfdff"/><rect x="47" y="31" width="1" height="5" fill="#dfe8f1"/><rect x="48" y="34" width="4" height="2" fill="#c78f62"/><rect x="42" y="36" width="6" height="1" fill="#dfe8f1"/><rect x="48" y="36" width="3" height="1" fill="#c78f62"/><rect x="51" y="36" width="1" height="1" fill="#b07750"/><g class="st"><rect x="45" y="26" width="1" height="2" fill="#ffffff"/><rect x="43" y="27" width="1" height="2" fill="#ffffff"/><rect x="47" y="27" width="1" height="2" fill="#ffffff"/></g></g><g class="p3"><rect x="40" y="26" width="1" height="1" fill="#5b9bea"/><rect x="41" y="26" width="1" height="1" fill="#7bb2f2"/><rect x="42" y="26" width="2" height="1" fill="#5b9bea"/><rect x="39" y="27" width="4" height="1" fill="#4682d4"/><rect x="43" y="27" width="2" height="1" fill="#5b9bea"/><rect x="38" y="28" width="5" height="1" fill="#4682d4"/><rect x="43" y="28" width="1" height="1" fill="#7bb2f2"/><rect x="44" y="28" width="1" height="1" fill="#5b9bea"/><rect x="39" y="29" width="4" height="1" fill="#4682d4"/><rect x="45" y="29" width="1" height="1" fill="#5b9bea"/><rect x="41" y="30" width="2" height="1" fill="#5b9bea"/><rect x="43" y="29" width="2" height="2" fill="#7bb2f2"/><rect x="45" y="30" width="2" height="1" fill="#5b9bea"/><rect x="44" y="31" width="2" height="1" fill="#7bb2f2"/><rect x="46" y="31" width="2" height="1" fill="#5b9bea"/><rect x="42" y="31" width="2" height="2" fill="#5b9bea"/><rect x="44" y="32" width="3" height="1" fill="#7bb2f2"/><rect x="47" y="32" width="1" height="1" fill="#5b9bea"/><rect x="43" y="33" width="2" height="1" fill="#5b9bea"/><rect x="45" y="33" width="3" height="1" fill="#7bb2f2"/><rect x="48" y="33" width="1" height="1" fill="#5b9bea"/><rect x="44" y="34" width="2" height="1" fill="#5b9bea"/><rect x="46" y="34" width="2" height="1" fill="#7bb2f2"/><rect x="48" y="34" width="2" height="1" fill="#5b9bea"/><rect x="47" y="35" width="2" height="1" fill="#7bb2f2"/><rect x="49" y="35" width="1" height="1" fill="#5b9bea"/><rect x="45" y="35" width="2" height="2" fill="#5b9bea"/><rect x="47" y="36" width="3" height="1" fill="#7bb2f2"/><rect x="46" y="37" width="2" height="1" fill="#5b9bea"/><rect x="48" y="37" width="1" height="1" fill="#7bb2f2"/><rect x="35" y="23" width="6" height="1" fill="#6b3d1f"/><rect x="35" y="24" width="5" height="1" fill="#fbfdff"/><rect x="36" y="25" width="4" height="1" fill="#7fd3e6"/><rect x="41" y="25" width="2" height="1" fill="#fbfdff"/><rect x="35" y="25" width="1" height="2" fill="#fbfdff"/><rect x="36" y="26" width="1" height="1" fill="#7fd3e6"/><rect x="37" y="26" width="2" height="1" fill="#fff"/><rect x="39" y="26" width="1" height="1" fill="#7fd3e6"/><rect x="41" y="26" width="1" height="1" fill="#c78f62"/><rect x="42" y="26" width="1" height="1" fill="#dba878"/><rect x="43" y="26" width="2" height="1" fill="#c78f62"/><rect x="35" y="27" width="5" height="2" fill="#fbfdff"/><rect x="40" y="24" width="1" height="5" fill="#dfe8f1"/><rect x="41" y="27" width="4" height="2" fill="#c78f62"/><rect x="35" y="29" width="6" height="1" fill="#dfe8f1"/><rect x="41" y="29" width="3" height="1" fill="#c78f62"/><rect x="44" y="29" width="1" height="1" fill="#b07750"/><g class="st"><rect x="38" y="19" width="1" height="2" fill="#ffffff"/><rect x="36" y="20" width="1" height="2" fill="#ffffff"/><rect x="40" y="20" width="1" height="2" fill="#ffffff"/></g></g>
-</svg>
-</div>
-</section>
-
-<section id="about" class="reveal">
-  <h2>About <span class="grad">Me</span></h2><p class="sub">A little about who I am.</p>
-  <div class="grid2">
-    <div class="card"><h3>Hi, I'm Dhrubajyoti Das</h3><p>I analyse data with Python, SQL, Power BI and Excel, and turn it into clear dashboards and insights. I love finding the story hiding in a messy dataset.</p>
-<pre>async function buildSomething() {
-  const idea = await think();
-  return ship(idea);
-}</pre></div>
-    <div class="card"><h3>Time zone</h3><p>Based in India (IST). Open to remote and in-person collaboration.</p><p style="margin-top:12px">Local time · <b id="clock"></b></p>
-    <h3 style="margin-top:22px">Have an idea? Let's talk.</h3><button class="btn p" style="margin-top:10px" id="copy">Copy Email Address</button></div>
+</svg></div>
   </div>
-</section>
+  <div class="stats">
+    <div class="stat"><b>18</b><span>Projects on GitHub</span></div>
+    <div class="stat"><b>4</b><span>Certificates</span></div>
+    <div class="stat"><b>255k</b><span>Loans in my largest analysis</span></div>
+  </div>
+</div>
 
-<section id="skills" class="reveal">
-  <h2>My Technical <span class="grad">Skills</span></h2><p class="sub">Technologies I've worked with so far</p>
-  <div class="marquee"><div class="track" id="track"></div></div>
-</section>
-
-<section id="projects" class="reveal">
-  <h2>My <span class="grad">Work</span></h2><p class="sub">Explore my latest projects and creations.</p>
+<section id="projects"><div class="wrap">
+  <div class="eyebrow">Projects</div>
+  <h2>What I have built</h2>
+  <p class="sub">Each card gives the main result. The code, data and write-up are in the repository.</p>
   <div class="filters" id="filters"></div>
-  <div class="projects" id="projects-grid"></div>
-</section>
+  <div class="grid g3" id="pgrid"></div>
+</div></section>
 
-<section id="certs" class="reveal"><h2>My <span class="grad">Certificates</span></h2><p class="sub">Courses, hackathons and programs I've completed.</p><div class="projects" id="certs-grid"></div></section>
+<section id="findings"><div class="wrap">
+  <div class="eyebrow">Findings</div>
+  <h2>Where the first reading was not the whole story</h2>
+  <p class="sub">Four results that looked simple, and what changed once I checked them.</p>
+  <div class="grid g2">
+    <div class="card check reveal"><h3>IT spend against plan</h3>
+      <div class="row"><div class="a"><small>As reported</small><div class="n">+5.9%</div></div><div class="b"><small>Like for like</small><div class="n">−4.1%</div></div></div>
+      <p>The plan counted on an $84.0M credit that was never booked. Leaving it out turns an overspend into an underspend.</p>
+      <a class="go" href="https://github.com/KyRo7777/IT-Department-Dashboard">See the project</a></div>
+    <div class="card check reveal"><h3>Fall in city air pollution</h3>
+      <div class="row"><div class="a"><small>All cities</small><div class="n">26%</div></div><div class="b"><small>Same six cities</small><div class="n">20%</div></div></div>
+      <p>Cleaner cities joined the data later and pulled the average down. Only 7 cities were measured in 2015 and 26 by 2020.</p>
+      <a class="go" href="https://github.com/KyRo7777/National-Air-Quality">See the project</a></div>
+    <div class="card check reveal"><h3>Hospital bills by condition</h3>
+      <div class="row"><div class="a"><small>Test result</small><div class="n">p = 0.047</div></div><div class="b"><small>Share explained</small><div class="n">0.02%</div></div></div>
+      <p>The test says "significant", but condition explains almost none of the variation. The bill differs by only 2.6% between conditions.</p>
+      <a class="go" href="https://github.com/KyRo7777/US-Healthcare">See the project</a></div>
+    <div class="card check reveal"><h3>Heart disease risk model</h3>
+      <div class="row"><div class="a"><small>Accuracy</small><div class="n">84.8%</div></div><div class="b"><small>Recall, CHD class</small><div class="n">8%</div></div></div>
+      <p>The model is right most of the time because most people have no disease. It finds only 8% of real cases, so it is not a screening tool.</p>
+      <a class="go" href="https://github.com/KyRo7777/Chronic-heart-disease">See the project</a></div>
+  </div>
+</div></section>
 
-<section id="contact" class="reveal">
-  <h2>Get in <span class="grad">Touch</span></h2><p class="sub">Have a role, a project, or just a hello in mind? Send a message.</p>
-  <form id="form"><input name="name" placeholder="Name *" required><input name="email" type="email" placeholder="Email *" required><input name="subject" placeholder="Subject"><textarea name="message" rows="5" placeholder="Message *" required></textarea><button class="btn p" type="submit">Send Message</button></form>
-</section>
+<section id="skills"><div class="wrap">
+  <div class="eyebrow">Skills</div>
+  <h2>Tools I use</h2>
+  <p class="sub">The ones I have actually used in the projects above.</p>
+  <div class="grid g2">
+    <div class="skill"><h3>SQL</h3><p>PostgreSQL, joins, CTEs, window functions, cohorts and RFM segmentation</p></div>
+    <div class="skill"><h3>Python</h3><p>Pandas, NumPy, Matplotlib, Seaborn, SciPy, statsmodels, Jupyter</p></div>
+    <div class="skill"><h3>Dashboards and spreadsheets</h3><p>Power BI and DAX, Excel with Power Query and pivot tables, Google Sheets</p></div>
+    <div class="skill"><h3>Statistics</h3><p>Hypothesis tests, effect sizes, regression, time series</p></div>
+    <div class="skill"><h3>Machine learning</h3><p>scikit-learn, gradient boosting, SVM, logistic regression, SHAP, TensorFlow, OpenCV</p></div>
+    <div class="skill"><h3>Other</h3><p>Git and GitHub, Flask, FastAPI</p></div>
+  </div>
+</div></section>
 
-<footer>© 2026 Dhrubajyoti Das<br>Crafted with code, curiosity &amp; coffee</footer>
+<section id="certificates"><div class="wrap">
+  <div class="eyebrow">Certificates</div>
+  <h2>Courses completed</h2>
+  <p class="sub">Each one can be verified online.</p>
+  <div class="grid g2" id="cgrid"></div>
+</div></section>
+
+<section id="education"><div class="wrap">
+  <div class="eyebrow">Education</div>
+  <h2>Where I study</h2>
+  <div class="edu" style="margin-top:22px">
+    <div><b>B.Tech, Computer Science and Engineering</b><span>Techno India University, Kolkata · 2023 to 2027 · DGPA 7.78</span></div>
+    <div><b>ISC</b><span>St. Claret School, Kolkata · 2023</span></div>
+    <div><b>ICSE</b><span>St. Claret School, Kolkata · 2021</span></div>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <div class="eyebrow">Contact</div>
+  <h2>Get in touch</h2>
+  <p class="sub">I'm looking for a data analyst role or internship. The quickest way to reach me is email.</p>
+  <div class="contact">
+    <a class="btn p" href="mailto:dd29062004@gmail.com">Email me</a>
+    <a class="btn g" href="https://www.linkedin.com/in/dhrubajyoti-das-806ab742a">LinkedIn</a>
+    <a class="btn g" href="https://github.com/KyRo7777">GitHub</a>
+    <a class="btn g" href="https://www.kaggle.com/kyro77">Kaggle</a>
+    <a class="btn g" href="Dhrubajyoti-Das-Resume.pdf">Resume (PDF)</a>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap">© Dhrubajyoti Das · Kolkata, India</div></footer>
 
 <script>
-// ===== EDIT THIS: your content =====
-const PROFILE={
-  kaggle:"https://www.kaggle.com/kyro77",            // your Kaggle profile URL, e.g. https://www.kaggle.com/yourhandle
-  email:"dd29062004@gmail.com",
-  timezone:"Asia/Kolkata",
-  resume:"Dhrubajyoti-Das-Resume.pdf",
-  
-  roles:["Data Analyst","SQL & Power BI Developer","Machine Learning Learner"],
-  skills:["Python","Pandas","SQL","PostgreSQL","Power BI","DAX","Excel","Google Sheets","scikit-learn","SHAP","OpenCV","Jupyter"],
-  projects:[
-    ["Credit-Risk-Modelling","ML","Machine learning default prediction on 32k loans, explained with SHAP.",["Python","scikit-learn","SHAP"]],
-    ["Loan-Default-Analysis","Python","EDA and hypothesis testing on 255k loans to find what drives default.",["Python","Statistics"]],
-    ["Superstore-Sales","Python","Sales and profit analysis of 9,994 order lines by discount, region and segment.",["Python","EDA"]],
-    ["Pro-Kabaddi-League","Python","Match results, team performance and player stats across seasons 1-10.",["Python","Sports analytics"]],
-    ["PhonePe-Digital-Payments","Python","UPI digital payments in India (2018-2026) by state, district and quarter.",["Python","Fintech"]],
-    ["COVID19-Analysis","Python","Time series analysis of global COVID-19 cases and deaths.",["Pandas","Time series"]],
-    ["Parkinson-s-disease-prediction","ML","Voice-feature based prediction comparing Random Forest and Linear SVM.",["Python","ROC-AUC"]],
-    ["Chronic-heart-disease","ML","10-year coronary heart disease risk model on the Framingham dataset.",["Python","ML"]],
-    ["OpenCv-Image-Processing-and-CNN","ML","OpenCV image and video processing, face recognition and a CNN classifier.",["OpenCV","CNN"]],
-    ["Ecommerce-Business-SQL","SQL","Olist e-commerce SQL: joins, cohorts, RFM and delivery performance.",["SQL","RFM"]],
-    ["Retail-Store-SQL","SQL","23k retail transactions: customers, categories, returns and channels.",["PostgreSQL"]],
-    ["Ecommerce-Orders-PowerBI","Power BI","Power BI report on 100k orders: sales, delivery, payments and reviews.",["Power BI"]],
-    ["IT-Department-Dashboard","Power BI","IT spend dashboard: actuals vs plan by scenario, cost area and period.",["Power BI","DAX"]],
-    ["Spotify-user-analytics-dashboard","Dashboard","Interactive Google Sheets dashboard on user segments, engagement and devices.",["Google Sheets"]],
-    ["India-CPI-Inflation","Excel","India CPI inflation 2013-2026: national trends, states and categories.",["Excel"]],
-    ["US-Healthcare","Excel","55,500 hospital admissions: cleaning, billing, conditions and patient trends.",["Excel"]],
-    ["National-Air-Quality","Excel","Air quality in 26 Indian cities, the 2020 lockdown and a dashboard.",["Excel","Dashboard"]],
-    ["PharmacyInventoryPro","Python","AI-powered pharmacy inventory system with multilanguage support.",["Python","AI"]]
-  ].map(p=>({title:p[0].replace(/-s-/,"'s ").replace(/-/g,' '),cat:p[1],desc:p[2],tags:p[3],live:"",repo:"https://github.com/KyRo7777/"+p[0]})),
-  certs:[
-    {t:"Python for Data Science, AI & Development",o:"IBM · Coursera",d:"Feb 18, 2026",u:"https://coursera.org/verify/105GZMJKWK74"},
-    {t:"Machine Learning with Python",o:"IBM Developer Skills Network",d:"Feb 1, 2026",u:"https://courses.ibmlearning.skillsnetwork.site/certificates/7d5c12423e18436ba31c209a2497f4c5"},
-    {t:"Deep Learning with TensorFlow",o:"IBM Developer Skills Network",d:"Feb 1, 2026",u:"https://courses.ibmlearning.skillsnetwork.site/certificates/06a8625877884c92a05793ed1cf33058"},
-    {t:"Prompt Engineering for Everyone",o:"IBM Developer Skills Network",d:"Jan 31, 2026",u:"https://courses.ibmlearning.skillsnetwork.site/certificates/ea12d91abbcf40ec860d1633f0dd1638"}
-  ]
-};
-// ===================================
+const GH="https://github.com/KyRo7777/";
+const P=[
+ ["Credit-Risk-Modelling","Machine learning","Credit risk model","A default model on 32,409 loans reaches ROC-AUC 0.908 without using the lender's own grade or rate.","Python, scikit-learn, SHAP"],
+ ["Loan-Default-Analysis","Python","Loan default drivers","Age is the strongest driver: 20.8% of 18 to 25 year olds default, against 6.1% of those over 50.","Python, statistics"],
+ ["Superstore-Sales","Python","Superstore profit","Lines discounted 30% or more are 14% of the total and lose $135k. Profit turns negative above a 20% discount.","Python, EDA"],
+ ["Pro-Kabaddi-League","Python","Pro Kabaddi League","Tackling goes with winning more than raiding does: r = 0.66 against 0.29 across ten seasons.","Python, statistics"],
+ ["PhonePe-Digital-Payments","Python","PhonePe digital payments","Yearly UPI value grew from ₹1.6 lakh crore in 2018 to ₹155.4 lakh crore in 2025, and growth is slowing.","Python, SQL"],
+ ["COVID19-Analysis","Python","COVID-19 in waves","The biggest wave was not the deadliest. Deaths per case fell from 2.27% in 2020 to 0.33% in 2022.","Python, time series"],
+ ["Parkinson-s-disease-prediction","Machine learning","Parkinson's detection","A linear SVM classifies voice measurements and reaches 87.2% test accuracy. A learning project, not a diagnosis tool.","Python, SVM"],
+ ["Chronic-heart-disease","Machine learning","Heart disease risk","Logistic regression on the Framingham data: 84.8% accuracy, but only 8% recall for the disease class.","Python, logistic regression"],
+ ["OpenCv-Image-Processing-and-CNN","Machine learning","OpenCV and CNN","From image basics to face recognition, ending in a CNN that classifies cartoon characters.","Python, OpenCV, TensorFlow"],
+ ["Ecommerce-Business-SQL","SQL","E-commerce in SQL","96.9% of 96,096 customers bought only once. Retention is the weak point, not sales growth.","PostgreSQL, cohorts, RFM"],
+ ["Retail-Store-SQL","SQL","Retail store in SQL","Net revenue has been flat near ₹15 to 16M a year, and returns take 10.7% of gross sales.","PostgreSQL"],
+ ["Ecommerce-Orders-PowerBI","Power BI","E-commerce orders report","A report on 100k orders where every figure is a live DAX measure. January to August revenue grew 2.37 times.","Power BI, DAX"],
+ ["IT-Department-Dashboard","Power BI","IT spend dashboard","Reported as 5.9% over plan, but 4.1% under it once an unbooked credit is left out.","Power BI, DAX"],
+ ["Spotify-user-analytics-dashboard","Dashboard","Spotify user dashboard","A Google Sheets dashboard on 5,000 users: subscriptions, engagement, devices and genres.","Google Sheets"],
+ ["India-CPI-Inflation","Excel","India CPI inflation","Inflation is 4.82% in August 2026 and has risen every month since 0.04% in October 2025.","Excel, Power Query"],
+ ["US-Healthcare","Excel","US hospital admissions","Bills barely differ by condition, a 2.6% gap, even though a test gives p = 0.047.","Excel, pivot tables"],
+ ["National-Air-Quality","Excel","India air quality","PM2.5 fell from 53 to 30 µg/m³ in the 2020 lockdown. Winter air is about twice as bad as monsoon air.","Excel, dashboard"],
+ ["PharmacyInventoryPro","Python","Pharmacy inventory app","A Flask app with batch and expiry tracking, reorder signals and English, Hindi and Bengali screens.","Python, Flask"]
+].map(p=>({repo:p[0],cat:p[1],title:p[2],desc:p[3],tags:p[4]}));
+const C=[
+ {t:"Python for Data Science, AI & Development",o:"IBM on Coursera",d:"February 2026",u:"https://coursera.org/verify/105GZMJKWK74"},
+ {t:"Machine Learning with Python",o:"IBM Developer Skills Network",d:"February 2026",u:"https://courses.ibmlearning.skillsnetwork.site/certificates/7d5c12423e18436ba31c209a2497f4c5"},
+ {t:"Deep Learning with TensorFlow",o:"IBM Developer Skills Network",d:"February 2026",u:"https://courses.ibmlearning.skillsnetwork.site/certificates/06a8625877884c92a05793ed1cf33058"},
+ {t:"Prompt Engineering for Everyone",o:"IBM Developer Skills Network",d:"January 2026",u:"https://courses.ibmlearning.skillsnetwork.site/certificates/ea12d91abbcf40ec860d1633f0dd1638"}
+];
 const $=s=>document.querySelector(s);
-if(PROFILE.kaggle){$('#kaggle').href=PROFILE.kaggle;$('#kaggle').hidden=false}
-$('#resume').href=PROFILE.resume;
-// typing role
-let ri=0,ci=0,del=false;
-(function type(){const w=PROFILE.roles[ri];$('#role').textContent=w.slice(0,ci);
- if(!del&&ci++==w.length){del=true;return setTimeout(type,1200)}
- if(del&&--ci<0){del=false;ci=0;ri=(ri+1)%PROFILE.roles.length}
- setTimeout(type,del?40:90)})();
-// skills
-const sk=[...PROFILE.skills,...PROFILE.skills];
-$('#track').innerHTML=sk.map(s=>`<span>${s}</span>`).join('');
-// projects + filters
-const cats=['All',...new Set(PROFILE.projects.map(p=>p.cat))];
-function render(c){
- $('#filters').innerHTML=cats.map(x=>`<button class="${x==c?'on':''}" data-c="${x}">${x}</button>`).join('');
- $('#projects-grid').innerHTML=PROFILE.projects.filter(p=>c=='All'||p.cat==c).map(p=>`<div class="card"><h3>${p.title}</h3><p>${p.desc}</p>${p.tags.map(t=>`<span class="tag">${t}</span>`).join('')}<div class="links">${p.live?`<a href="${p.live}">Live Website</a>`:''}${p.repo?`<a href="${p.repo}">GitHub</a>`:''}</div></div>`).join('');
+const cats=["All",...new Set(P.map(p=>p.cat))];
+function draw(c){
+  $("#filters").innerHTML=cats.map(x=>`<button class="${x===c?"on":""}" data-c="${x}">${x}${x==="All"?" "+P.length:""}</button>`).join("");
+  $("#pgrid").innerHTML=P.filter(p=>c==="All"||p.cat===c).map(p=>`<div class="card"><h3>${p.title}</h3><p>${p.desc}</p><div class="meta">${p.tags}</div><a class="go" href="${GH+p.repo}">View on GitHub</a></div>`).join("");
 }
-render('All');
-$('#filters').onclick=e=>{if(e.target.dataset.c)render(e.target.dataset.c)};
-// certificates
-$('#certs-grid').innerHTML=PROFILE.certs.map(c=>`<div class="card"><div class="date">${c.d}</div><h3 style="margin-top:4px">${c.t}</h3><p>${c.o}</p><div class="links"><a href="${c.u}" target="_blank" rel="noopener">Verify certificate</a></div></div>`).join('');
-// clock
-const tick=()=>$('#clock').textContent=new Date().toLocaleTimeString('en-US',{timeZone:PROFILE.timezone,hour:'numeric',minute:'2-digit'});tick();setInterval(tick,30000);
-// copy email
-$('#copy').onclick=async e=>{try{await navigator.clipboard.writeText(PROFILE.email)}catch(_){}e.target.textContent='Copied!';setTimeout(()=>e.target.textContent='Copy Email Address',1500)};
-// form -> mailto (no backend needed)
-$('#form').onsubmit=e=>{e.preventDefault();const f=new FormData(e.target);
- location.href=`mailto:${PROFILE.email}?subject=${encodeURIComponent(f.get('subject')||'Portfolio message from '+f.get('name'))}&body=${encodeURIComponent(f.get('message')+'\n\n— '+f.get('name')+' ('+f.get('email')+')')}`};
-// reveal + active nav
-const io=new IntersectionObserver(es=>es.forEach(x=>x.isIntersecting&&x.target.classList.add('in')),{threshold:.1});
-document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
-const links=[...document.querySelectorAll('nav a')];
-addEventListener('scroll',()=>{let cur='hero';document.querySelectorAll('section').forEach(s=>{if(scrollY>=s.offsetTop-160)cur=s.id});links.forEach(a=>a.classList.toggle('on',a.hash=='#'+cur))});
-// starfield
-const cv=$('#stars'),cx=cv.getContext('2d');let st=[];
-function size(){cv.width=innerWidth;cv.height=innerHeight;st=Array.from({length:110},()=>({x:Math.random()*cv.width,y:Math.random()*cv.height,r:Math.random()*1.6+.3,v:Math.random()*.25+.05}))}
-size();addEventListener('resize',size);
-(function draw(){cx.clearRect(0,0,cv.width,cv.height);cx.strokeStyle='#22d3ee';cx.fillStyle='rgba(34,211,238,.12)';st.forEach(s=>{s.y-=s.v*1.2;if(s.y<-10)s.y=cv.height+10;cx.globalAlpha=.55;cx.beginPath();cx.arc(s.x,s.y,s.r*3,0,7);cx.fill();cx.stroke()});requestAnimationFrame(draw)})();
+draw("All");
+$("#filters").onclick=e=>{if(e.target.dataset.c)draw(e.target.dataset.c)};
+$("#cgrid").innerHTML=C.map(c=>`<div class="card"><div class="date">${c.d}</div><h3>${c.t}</h3><p>${c.o}</p><a class="go" href="${c.u}">Verify certificate</a></div>`).join("");
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}}),{threshold:.1});
+document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+const links=[...document.querySelectorAll("nav a")];
+addEventListener("scroll",()=>{let cur="";document.querySelectorAll("section").forEach(s=>{if(scrollY>=s.offsetTop-120)cur=s.id});links.forEach(a=>a.classList.toggle("on",a.hash==="#"+cur))},{passive:true});
 </script>
 </body>
 </html>
